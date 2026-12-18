@@ -58,7 +58,7 @@ const cls=r=>!r?'g':r.includes('xuất sắc')?'':r.includes('tốt')?'n':r.incl
 // ===== KẾT NỐI MÁY CHỦ GOOGLE APPS SCRIPT =====
 // Cách 1: dán Script URL vào dòng DEFAULT_URL bên dưới (mọi người dùng không phải nhập lại).
 // Cách 2: để trống, người dùng dán URL ở màn hình đăng nhập (lưu trong trình duyệt).
-const DEFAULT_URL='';
+const DEFAULT_URL='https://script.google.com/macros/s/AKfycbzcuAq-sNyrqVxYAf0FsjlaaIugBsTVoOrRwpNWWIgmknCjgMGD5Z_2TKYWE62GsPIi5g/exec';
 const URL_OK=u=>/^https:\/\/script\.google\.com\/(a\/[^\/]+\/)?macros\/s\/[\w-]+\/exec$/.test(u);
 function getUrl(){let u='';try{u=localStorage.getItem('kpi_url')||''}catch(e){}return (DEFAULT_URL||u).trim()}
 function setUrl(u){try{localStorage.setItem('kpi_url',u.trim())}catch(e){}}
