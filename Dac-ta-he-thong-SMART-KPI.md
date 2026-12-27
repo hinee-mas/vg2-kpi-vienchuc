@@ -19,16 +19,21 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Giáo viên 7 nhóm (GV01 giảng dạy; GV02 kiểm tra, đánh giá; GV03 giáo dục, quản lý học sinh; GV04 sinh hoạt chuyên môn; GV05 tự học, bồi dưỡng; GV06 hoạt động chung; GV07 phát sinh — tự tính vào tiêu chí 1.2). Giáo viên kiêm tổ trưởng thêm TT01–TT03 (10 nhóm). Mỗi nhóm gắn 7 chỉ số KPI giáo viên.
 - Quy trình: đăng ký → cấp trên trực tiếp duyệt (tổ viên: tổ trưởng; tổ trưởng: PHT; PHT: thẳng HT) → HT phê duyệt (HT duyệt được ở bước nào cũng là phê duyệt cuối) → nộp (link minh chứng, báo cáo, số sản phẩm) → chốt tiến độ → nghiệm thu chất lượng (số sản phẩm đạt, biên bản) → viên chức xác nhận.
 - Nhiệm vụ Chi đoàn: MỘT nhóm chung, không tách mã theo chức vụ Đoàn, gộp vào nhiệm vụ của mọi người có cột Doan trong NhanSu (BT, PBT, UV, DV; chỉ để ghi chức vụ). Mã lưu nội bộ DV01, không hiện trên giao diện. Chấm duyệt như nhiệm vụ khác: tổ trưởng/PHT → HT; Bí thư không có quyền duyệt riêng.
+- Đăng ký: chọn sản phẩm từ danh sách xổ xuống của nhóm (tách từ cột SanPham của NhomKPI, thêm được sản phẩm khác); chọn bao nhiêu sản phẩm thì số lượng là bấy nhiêu và có bấy nhiêu ô minh chứng (cột SPCT của CongViec: [{t,u}]). Nhiệm vụ đăng ký trước 27/12/2026 không có SPCT, vẫn nộp theo cách cũ.
+- Người chấm tiến độ, chất lượng: hệ thống tự điền theo phân cấp và khóa; máy chủ bỏ qua giá trị gửi lên.
+- Việc đột xuất kèm theo (Có/Không): chọn Có thì nhập tên việc và tải minh chứng; lưu thành nhiệm vụ phát sinh riêng, tính ở tiêu chí 1.2.
 - Nhiệm vụ cấp thẩm quyền giao: bắt buộc tải thông báo kết luận/biên bản; duyệt ngay.
 - Thay đổi nhiệm vụ tự cập nhật điểm Phần B đã lưu của người thực hiện và của tổ trưởng/HT/PHT phụ trách.
 
 ## Phiếu và xuất phiếu
-- Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Minh chứng chỉ nộp MỘT nơi, cùng nhiệm vụ; phiếu tự lấy theo. Gửi phiếu cần ít nhất một nhiệm vụ đã nộp kèm minh chứng. Link đã nhập ở phiếu trước 27/12/2026 được giữ, chỉ xem.
+- Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Tải minh chứng ngay tại từng nhóm tiêu chí của phiếu: nhóm tính từ nhiệm vụ (số lượng, chất lượng, tiến độ) tải theo từng sản phẩm, lưu chung một chỗ với trang Nhiệm vụ; Phần A và các nhóm chấm mức tải trực tiếp cho nhóm (cột MCNhom). Gửi phiếu cần có minh chứng.
 - Mọi tài khoản có phiếu (kể cả HT) tự xuất phiếu Word đúng mẫu Phụ lục II, kèm bảng chấm chi tiết và danh sách nhiệm vụ; HT/quản trị xuất hàng loạt .zip; In/Ctrl+P in đúng mẫu.
 
 ## Hạn và khóa
 - Quy tắc chung: ngày 05 tháng đầu quý hoàn thành đánh giá quý trước (cả tự đánh giá và cấp trên) và đăng ký xong nhiệm vụ quý mới. Quản trị sửa được từng mốc của từng kỳ.
-- Riêng đợt đầu: Quý 4/2026–HK1 đăng ký đến 31/12/2026, gửi phiếu và đánh giá 05–08/01/2027; Quý 1/2027 đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
+- Kỳ "Quý 4/2026" riêng của bản cũ đã gộp vào kỳ chung (Loai = gop, ẩn khỏi danh sách, không xóa dòng).
+- Quản trị xem danh sách chưa đăng ký ở Kỳ và hạn nộp, mở lại riêng phần đăng ký cho từng người hoặc nhiều người (cột MoDKDen của PhieuDG, ghi lý do).
+- Riêng đợt đầu: Quý 4/2026–HK1 đăng ký đến 03/01/2027, gửi phiếu và đánh giá 05–08/01/2027; Quý 1/2027 đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
 - Đăng ký trễ tự khóa (thêm, sửa, trình); nhiệm vụ bị trả lại vẫn sửa, trình lại được; việc cấp trên giao không bị khóa theo hạn đăng ký. Quản trị mở lại từng người (ghi lý do).
 - Nhiệm vụ có hạn vào hoặc sau ngày cuối kỳ được nộp đến hết hạn tự đánh giá mà không tính trễ.
 
@@ -48,9 +53,11 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Nâng cấp 27/12/2026: hàm `capNhatHeThong` (sao lưu, đặt mốc kỳ, Trần Thị Thu Thuỷ là Tổ trưởng Tổ Văn phòng); quên chạy thì tự nâng cấp ở lần đăng nhập đầu.
 
 ## Minh chứng
-- Đường dẫn lưu trong trang tính CongViec (MinhChung khi nộp, VBGiao, FileNT). PhieuDG (MCNhom, MinhChung) chỉ còn giữ dữ liệu cũ.
+- Đường dẫn lưu trong trang tính CongViec (SPCT từng sản phẩm, MinhChung, VBGiao, FileNT). PhieuDG.MCNhom lưu minh chứng của Phần A và các nhóm chấm mức.
 - Tệp tải lên lưu trong Drive của tài khoản triển khai Apps Script: `SMART KPI - Minh chứng / <mã kỳ> / <mã - họ tên>`, chia sẻ "ai có đường liên kết đều xem được".
 
 ## Điểm nhà trường cần quyết định
+- Không có việc phát sinh thì tiêu chí 1.2 đang tính đủ 10 điểm; Phụ lục 2 không quy định trường hợp này.
+- PHT chấm tổ trưởng khác khoản 2b Điều 10 Quy chế (Hiệu trưởng đánh giá tổ trưởng); cần văn bản phân công, ủy quyền hoặc sửa Quy chế.
 1. Quy tắc tổng hợp điểm năm (hiện: trung bình cộng các kỳ).
 2. Phạm vi phụ trách của từng phó hiệu trưởng nếu có nhiều PHT (hiện: mọi PHT đánh giá được mọi tổ trưởng).
