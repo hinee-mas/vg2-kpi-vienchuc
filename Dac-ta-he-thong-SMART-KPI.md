@@ -1,11 +1,11 @@
 # Đặc tả hệ thống SMART KPI 2026 Vĩnh Gia 2
 
-Cập nhật: 22/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất lượng viên chức và người lao động (QĐ của Hiệu trưởng ngày 25/11/2026), Nghị định 233/2026/NĐ-CP, Công văn 5912/UBND-TH ngày 20/11/2026 của UBND tỉnh An Giang; mẫu phiếu Phụ lục II NĐ 233/2026.
+Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất lượng viên chức và người lao động (QĐ của Hiệu trưởng ngày 25/11/2026), Nghị định 233/2026/NĐ-CP, Công văn 5912/UBND-TH ngày 20/11/2026 của UBND tỉnh An Giang; mẫu phiếu Phụ lục II NĐ 233/2026.
 
 ## Kiến trúc
 - Máy chủ: Google Apps Script gắn Google Trang tính riêng tư (tệp `Code.gs`, `DanhMuc.gs`).
 - Giao diện: một tệp `index.html` trên Vercel, địa chỉ máy chủ trong `config.js`.
-- Kỳ: Học kỳ 1 năm học 2026–2027 (chấm tháng 01/2027), Quý 1–4/2027; xếp loại năm tổng hợp từ các kỳ (Điều 11), kết quả kỳ dùng để theo dõi (Điều 14).
+- Kỳ: Quý 4/2026 và Học kỳ 1 năm học 2026–2027 (một kỳ chung, mã HK1-2026-2027, 05/09–31/12/2026), Quý 1–4/2027; xếp loại năm tổng hợp từ các kỳ (Điều 11), kết quả kỳ dùng để theo dõi (Điều 14).
 
 ## Chấm điểm
 - 100 điểm = Phần A 30 (Điều 5; nhóm I 15, II 10, III 5) + Phần B 70.
@@ -17,27 +17,39 @@ Cập nhật: 22/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 
 ## Trục nhiệm vụ
 - Giáo viên 7 nhóm (GV01 giảng dạy; GV02 kiểm tra, đánh giá; GV03 giáo dục, quản lý học sinh; GV04 sinh hoạt chuyên môn; GV05 tự học, bồi dưỡng; GV06 hoạt động chung; GV07 phát sinh — tự tính vào tiêu chí 1.2). Giáo viên kiêm tổ trưởng thêm TT01–TT03 (10 nhóm). Mỗi nhóm gắn 7 chỉ số KPI giáo viên.
-- Quy trình: đăng ký → tổ trưởng duyệt → HT phê duyệt → nộp (link minh chứng, báo cáo, số sản phẩm) → chốt tiến độ → nghiệm thu chất lượng (số sản phẩm đạt, biên bản) → viên chức xác nhận.
+- Quy trình: đăng ký → cấp trên trực tiếp duyệt (tổ viên: tổ trưởng; tổ trưởng: PHT; PHT: thẳng HT) → HT phê duyệt (HT duyệt được ở bước nào cũng là phê duyệt cuối) → nộp (link minh chứng, báo cáo, số sản phẩm) → chốt tiến độ → nghiệm thu chất lượng (số sản phẩm đạt, biên bản) → viên chức xác nhận.
 - Nhiệm vụ cấp thẩm quyền giao: bắt buộc tải thông báo kết luận/biên bản; duyệt ngay.
 - Thay đổi nhiệm vụ tự cập nhật điểm Phần B đã lưu của người thực hiện và của tổ trưởng/HT/PHT phụ trách.
 
 ## Phiếu và xuất phiếu
-- Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II; mỗi nhóm tiêu chí chọn mức bắt buộc link minh chứng.
+- Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Minh chứng chỉ nộp MỘT nơi, cùng nhiệm vụ; phiếu tự lấy theo. Gửi phiếu cần ít nhất một nhiệm vụ đã nộp kèm minh chứng. Link đã nhập ở phiếu trước 27/12/2026 được giữ, chỉ xem.
 - Mọi tài khoản có phiếu (kể cả HT) tự xuất phiếu Word đúng mẫu Phụ lục II, kèm bảng chấm chi tiết và danh sách nhiệm vụ; HT/quản trị xuất hàng loạt .zip; In/Ctrl+P in đúng mẫu.
 
 ## Hạn và khóa
-- Mặc định: tự đánh giá đến ngày 05 tháng kế tiếp sau kỳ; phê duyệt đến ngày 05 tháng tiếp theo nữa; quản trị sửa được từng kỳ. Quá hạn tự khóa; quản trị mở lại từng người (ghi lý do).
+- Quy tắc chung: ngày 05 tháng đầu quý hoàn thành đánh giá quý trước (cả tự đánh giá và cấp trên) và đăng ký xong nhiệm vụ quý mới. Quản trị sửa được từng mốc của từng kỳ.
+- Riêng đợt đầu: Quý 4/2026–HK1 đăng ký đến 31/12/2026, gửi phiếu và đánh giá 05–08/01/2027; Quý 1/2027 đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
+- Đăng ký trễ tự khóa (thêm, sửa, trình); nhiệm vụ bị trả lại vẫn sửa, trình lại được; việc cấp trên giao không bị khóa theo hạn đăng ký. Quản trị mở lại từng người (ghi lý do).
+- Nhiệm vụ có hạn vào hoặc sau ngày cuối kỳ được nộp đến hết hạn tự đánh giá mà không tính trễ.
 
 ## Phân quyền (Điều 10)
 - Quản trị: tài khoản, kỳ/hạn, vị trí việc làm, nhật ký, mở lại, xem và xuất phiếu; không duyệt, chấm, xếp loại.
 - HT: phê duyệt, giao việc, chấm, quyết định xếp loại; tự đánh giá để nộp UBND xã, không tự xếp loại mình.
-- PHT: giao việc, nhận xem xét, trả bổ sung. Tổ trưởng: duyệt, nghiệm thu, chấm và đề xuất cho tổ. Viên chức: dữ liệu của mình. Không ai tự chấm mình; quyền kiểm tra ở máy chủ.
+- Mọi viên chức (kể cả HT, PHT, tổ trưởng) đều tự chấm phiếu của mình; phân cấp dưới đây là phần cấp trên chấm duyệt. HT chấm duyệt toàn bộ.
+- Chấm duyệt gồm cả xếp loại: tổ trưởng xếp loại tổ viên, PHT xếp loại tổ trưởng (cột XepLoaiDX, NguoiDX của PhieuDG); HT phê duyệt từng người hoặc hàng loạt, đổi được mức; mức HT phê duyệt là mức chính thức (XepLoaiCuoi, Điều 10). Viên chức chỉ thấy kết quả sau khi HT phê duyệt.
+- PHT: duyệt nhiệm vụ, đánh giá tiến độ, chất lượng và chấm phiếu của tổ trưởng; giao việc, nhận xem xét, trả bổ sung; không phê duyệt cuối, không hoàn tất xếp loại. Tổ trưởng: duyệt, nghiệm thu, chấm và đề xuất cho thành viên trong tổ. HT đánh giá PHT. Viên chức: dữ liệu của mình. Không ai tự chấm mình; quyền kiểm tra ở máy chủ.
 
 ## Tài khoản, hiệu năng
 - Mật khẩu băm SHA-256 có salt; đổi mật khẩu mặc định lần đầu; khóa 10 phút sau 5 lần sai. Cấp lại mật khẩu một người/nhiều người/toàn bộ (gõ RESET), hủy phiên đang mở.
-- Đăng nhập trả luôn dữ liệu Trang chủ; đọc không khóa; bộ nhớ tạm máy chủ 3 phút, tự xóa khi có ghi; ghi theo tên cột; ngày theo múi giờ trang tính.
+- Đăng nhập trả luôn dữ liệu Trang chủ; đọc không khóa; ghi theo tên cột; ngày theo múi giờ trang tính.
+- Phiên đăng nhập có chữ ký (30 ngày nếu chọn "Ghi nhớ trên máy này", 12 giờ nếu không); đổi hoặc cấp lại mật khẩu thì phiên cũ mất hiệu lực. Mở lại app hiện ngay Trang chủ đã lưu, số liệu mới tải ngầm.
+- Bộ nhớ tạm trang tính 6 giờ, chia khối ≤ 90 KB; ghi qua app thì cập nhật bộ nhớ tạm ngay (không xóa), ghi nhiều dòng gộp một lượt; sửa tay trang tính thì chạy `lamMoiBoNho`. Kết quả đọc lưu tạm 10 phút theo số phiên bản dữ liệu.
+- Giữ nóng: hàm `giuNong` chạy 5 phút/lần (5h–23h, mọi ngày), bật bằng `batGiuNong` hoặc `capNhatHeThong`.
+- Nâng cấp 27/12/2026: hàm `capNhatHeThong` (sao lưu, đặt mốc kỳ, Trần Thị Thu Thuỷ là Tổ trưởng Tổ Văn phòng); quên chạy thì tự nâng cấp ở lần đăng nhập đầu.
+
+## Minh chứng
+- Đường dẫn lưu trong trang tính CongViec (MinhChung khi nộp, VBGiao, FileNT). PhieuDG (MCNhom, MinhChung) chỉ còn giữ dữ liệu cũ.
+- Tệp tải lên lưu trong Drive của tài khoản triển khai Apps Script: `SMART KPI - Minh chứng / <mã kỳ> / <mã - họ tên>`, chia sẻ "ai có đường liên kết đều xem được".
 
 ## Điểm nhà trường cần quyết định
 1. Quy tắc tổng hợp điểm năm (hiện: trung bình cộng các kỳ).
-2. Ngày chính xác của hạn phê duyệt (hiện: ngày 05 tháng thứ hai sau kỳ).
-3. Phạm vi phụ trách của từng phó hiệu trưởng (hiện: toàn trường).
+2. Phạm vi phụ trách của từng phó hiệu trưởng nếu có nhiều PHT (hiện: mọi PHT đánh giá được mọi tổ trưởng).
