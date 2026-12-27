@@ -18,6 +18,7 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 ## Trục nhiệm vụ
 - Giáo viên 7 nhóm (GV01 giảng dạy; GV02 kiểm tra, đánh giá; GV03 giáo dục, quản lý học sinh; GV04 sinh hoạt chuyên môn; GV05 tự học, bồi dưỡng; GV06 hoạt động chung; GV07 phát sinh — tự tính vào tiêu chí 1.2). Giáo viên kiêm tổ trưởng thêm TT01–TT03 (10 nhóm). Mỗi nhóm gắn 7 chỉ số KPI giáo viên.
 - Quy trình: đăng ký → cấp trên trực tiếp duyệt (tổ viên: tổ trưởng; tổ trưởng: PHT; PHT: thẳng HT) → HT phê duyệt (HT duyệt được ở bước nào cũng là phê duyệt cuối) → nộp (link minh chứng, báo cáo, số sản phẩm) → chốt tiến độ → nghiệm thu chất lượng (số sản phẩm đạt, biên bản) → viên chức xác nhận.
+- Nhiệm vụ Chi đoàn: MỘT nhóm chung, không tách mã theo chức vụ Đoàn, gộp vào nhiệm vụ của mọi người có cột Doan trong NhanSu (BT, PBT, UV, DV; chỉ để ghi chức vụ). Mã lưu nội bộ DV01, không hiện trên giao diện. Chấm duyệt như nhiệm vụ khác: tổ trưởng/PHT → HT; Bí thư không có quyền duyệt riêng.
 - Nhiệm vụ cấp thẩm quyền giao: bắt buộc tải thông báo kết luận/biên bản; duyệt ngay.
 - Thay đổi nhiệm vụ tự cập nhật điểm Phần B đã lưu của người thực hiện và của tổ trưởng/HT/PHT phụ trách.
 
