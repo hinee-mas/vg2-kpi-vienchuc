@@ -22,11 +22,13 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Đăng ký: chọn sản phẩm từ danh sách xổ xuống của nhóm (tách từ cột SanPham của NhomKPI, thêm được sản phẩm khác); chọn bao nhiêu sản phẩm thì số lượng là bấy nhiêu và có bấy nhiêu ô minh chứng (cột SPCT của CongViec: [{t,u}]). Nhiệm vụ đăng ký trước 27/12/2026 không có SPCT, vẫn nộp theo cách cũ.
 - Người chấm tiến độ, chất lượng: hệ thống tự điền theo phân cấp và khóa; máy chủ bỏ qua giá trị gửi lên.
 - Việc đột xuất kèm theo (Có/Không): chọn Có thì nhập tên việc và tải minh chứng; lưu thành nhiệm vụ phát sinh riêng, tính ở tiêu chí 1.2.
+- Duyệt nhiệm vụ và Nghiệm thu sản phẩm: danh sách theo tên từng người; bấm tên mở bảng nhiệm vụ của người đó, duyệt hoặc chốt tiến độ nhiều nhiệm vụ một lần (cvNhieu, chỉ trong phạm vi một người), nghiệm thu chất lượng vẫn làm từng nhiệm vụ; có nút chuyển người tiếp theo.
 - Nhiệm vụ cấp thẩm quyền giao: bắt buộc tải thông báo kết luận/biên bản; duyệt ngay.
 - Thay đổi nhiệm vụ tự cập nhật điểm Phần B đã lưu của người thực hiện và của tổ trưởng/HT/PHT phụ trách.
 
 ## Phiếu và xuất phiếu
 - Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Tải minh chứng ngay tại từng nhóm tiêu chí của phiếu: nhóm tính từ nhiệm vụ (số lượng, chất lượng, tiến độ) tải theo từng sản phẩm, lưu chung một chỗ với trang Nhiệm vụ; Phần A và các nhóm chấm mức tải trực tiếp cho nhóm (cột MCNhom). Gửi phiếu cần có minh chứng.
+- Khung "Cách chấm" đặt ngay dưới tiêu đề Phần A và Phần B (nội dung Phần B theo Phụ lục 2 hoặc 3), mở sẵn, thu gọn được, không in; dưới mỗi tiêu chí ghi điểm từng mức hoặc công thức.
 - Mọi tài khoản có phiếu (kể cả HT) tự xuất phiếu Word đúng mẫu Phụ lục II, kèm bảng chấm chi tiết và danh sách nhiệm vụ; HT/quản trị xuất hàng loạt .zip; In/Ctrl+P in đúng mẫu.
 
 ## Hạn và khóa
