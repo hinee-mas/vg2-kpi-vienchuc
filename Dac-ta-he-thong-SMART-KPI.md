@@ -42,7 +42,9 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Quy tắc chung: ngày 05 tháng đầu quý hoàn thành đánh giá quý trước (cả tự đánh giá và cấp trên) và đăng ký xong nhiệm vụ quý mới. Quản trị sửa được từng mốc của từng kỳ.
 - Kỳ "Quý 4/2026" riêng của bản cũ đã gộp vào kỳ chung (Loai = gop, ẩn khỏi danh sách, không xóa dòng).
 - Quản trị xem danh sách chưa đăng ký ở Kỳ và hạn nộp, mở lại riêng phần đăng ký cho từng người hoặc nhiều người (cột MoDKDen của PhieuDG, ghi lý do).
-- Riêng đợt đầu: Quý 4/2026–HK1 đăng ký đến 03/01/2027, gửi phiếu và đánh giá 05–08/01/2027; Quý 1/2027 đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
+- Riêng đợt đầu (đặt lại 29/12/2026): Quý 4/2026–HK1 đăng ký nhiệm vụ, sản phẩm 31/12/2026–04/01/2027; tự chấm, tự xếp loại 05–08/01/2027; mọi sản phẩm tự đăng ký chung hạn nộp 08/01/2027 (người dùng không chọn hạn). Quý 1/2027
+- Hết hạn tự chấm: tài khoản chưa gửi phiếu bị khóa; quản trị mở riêng từng người ở Quản trị → Kỳ và hạn nộp → "Chưa hoàn thành phiếu tự chấm" (chuaTC, moNhap; ghi lý do, ngày mở đến).
+- Quý 1/2027 đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
 - Đăng ký trễ tự khóa (thêm, sửa, trình); nhiệm vụ bị trả lại vẫn sửa, trình lại được; việc cấp trên giao không bị khóa theo hạn đăng ký. Quản trị mở lại từng người (ghi lý do).
 - Nhiệm vụ có hạn vào hoặc sau ngày cuối kỳ được nộp đến hết hạn tự đánh giá mà không tính trễ.
 
@@ -68,6 +70,8 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 ## Điểm nhà trường cần quyết định
 - Tiêu chí 1.2: chưa có nhiệm vụ nào được duyệt thì chưa tính; đã có nhiệm vụ mà không có việc phát sinh thì tính đủ 10 điểm. Phụ lục 2 không quy định trường hợp này.
 - Nhiệm vụ do chính Hiệu trưởng đăng ký hiện chưa có người duyệt trong hệ thống.
+- Hạn cấp trên chấm Quý 4/2026–HK1 đang trùng 08/01/2027; cần lùi lại để chấm người gửi phiếu ngày cuối.
+- Tiêu chí 3.2 (vượt tiến độ): app tính là vượt khi nộp trước 31/12/2026, trong khi đăng ký mới mở từ 31/12; cần chốt mốc.
 - PHT chấm tổ trưởng khác khoản 2b Điều 10 Quy chế (Hiệu trưởng đánh giá tổ trưởng); cần văn bản phân công, ủy quyền hoặc sửa Quy chế.
 1. Quy tắc tổng hợp điểm năm (hiện: trung bình cộng các kỳ).
 2. Phạm vi phụ trách của từng phó hiệu trưởng nếu có nhiều PHT (hiện: mọi PHT đánh giá được mọi tổ trưởng).
