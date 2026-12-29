@@ -35,7 +35,7 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 
 ## Phiếu và xuất phiếu
 - Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Tải minh chứng ngay tại từng nhóm tiêu chí của phiếu: nhóm tính từ nhiệm vụ (số lượng, chất lượng, tiến độ) tải theo từng sản phẩm, lưu chung một chỗ với trang Nhiệm vụ; Phần A và các nhóm chấm mức tải trực tiếp cho nhóm (cột MCNhom). Gửi phiếu cần có minh chứng.
-- Khung "Cách tính điểm Phần B" 3 bước đặt giữa, ngay dưới tiêu đề Phần B, không in; dưới mỗi tiêu chí ghi phép chia và các bậc điểm, bậc đang đạt được tô đậm; cột điểm ghi điểm và số liệu (ví dụ 9/10 sản phẩm = 90%) hoặc "Chưa tính" kèm lý do. Đầu phiếu chỉ còn họ tên, trạng thái, điểm và một dòng nhắc việc; nút xuất, in ở cuối phiếu.
+- Khung "Điểm Phần B được tính như thế nào?" đặt giữa, ngay dưới tiêu đề Phần B, không in: bảng 3 cột (phần điểm, đếm cái gì, ví dụ bằng số cụ thể), không nhắc đến Hiệu trưởng; dưới mỗi tiêu chí ghi phép chia và các bậc điểm, bậc đang đạt được tô đậm; cột điểm ghi điểm và số liệu (ví dụ 9/10 sản phẩm = 90%) hoặc "Chưa tính" kèm lý do. Đầu phiếu chỉ còn họ tên, trạng thái, điểm và một dòng nhắc việc; nút xuất, in ở cuối phiếu.
 - Mọi tài khoản có phiếu (kể cả HT) tự xuất phiếu Word đúng mẫu Phụ lục II, kèm bảng chấm chi tiết và danh sách nhiệm vụ; HT/quản trị xuất hàng loạt .zip; In/Ctrl+P in đúng mẫu.
 
 ## Hạn và khóa
