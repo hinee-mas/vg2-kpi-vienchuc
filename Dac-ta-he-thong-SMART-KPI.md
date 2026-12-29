@@ -42,9 +42,9 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Quy tắc chung: ngày 05 tháng đầu quý hoàn thành đánh giá quý trước (cả tự đánh giá và cấp trên) và đăng ký xong nhiệm vụ quý mới. Quản trị sửa được từng mốc của từng kỳ.
 - Kỳ "Quý 4/2026" riêng của bản cũ đã gộp vào kỳ chung (Loai = gop, ẩn khỏi danh sách, không xóa dòng).
 - Quản trị xem danh sách chưa đăng ký ở Kỳ và hạn nộp, mở lại riêng phần đăng ký cho từng người hoặc nhiều người (cột MoDKDen của PhieuDG, ghi lý do).
-- Riêng đợt đầu (đặt lại 29/12/2026): Quý 4/2026–HK1 đăng ký nhiệm vụ, sản phẩm 31/12/2026–04/01/2027; tự chấm, tự xếp loại 05–08/01/2027; mọi sản phẩm tự đăng ký chung hạn nộp 08/01/2027 (người dùng không chọn hạn). Quý 1/2027
+- Riêng đợt đầu (đặt lại 29/12/2026): Quý 4/2026–HK1 đăng ký nhiệm vụ, sản phẩm 31/12/2026–04/01/2027; tự chấm, tự xếp loại 05–08/01/2027; mọi sản phẩm tự đăng ký chung hạn nộp 08/01/2027 (người dùng không chọn hạn).
 - Hết hạn tự chấm: tài khoản chưa gửi phiếu bị khóa; quản trị mở riêng từng người ở Quản trị → Kỳ và hạn nộp → "Chưa hoàn thành phiếu tự chấm" (chuaTC, moNhap; ghi lý do, ngày mở đến).
-- Quý 1/2027 đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
+- Mốc Quý 1/2027: đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
 - Đăng ký trễ tự khóa (thêm, sửa, trình); nhiệm vụ bị trả lại vẫn sửa, trình lại được; việc cấp trên giao không bị khóa theo hạn đăng ký. Quản trị mở lại từng người (ghi lý do).
 - Nhiệm vụ có hạn vào hoặc sau ngày cuối kỳ được nộp đến hết hạn tự đánh giá mà không tính trễ.
 
@@ -65,7 +65,8 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 
 ## Minh chứng
 - Đường dẫn lưu trong trang tính CongViec (SPCT từng sản phẩm, MinhChung, VBGiao, FileNT). PhieuDG.MCNhom lưu minh chứng của Phần A và các nhóm chấm mức.
-- Tệp tải lên lưu trong Drive của tài khoản triển khai Apps Script: `SMART KPI - Minh chứng / <mã kỳ> / <mã - họ tên>`, chia sẻ "ai có đường liên kết đều xem được".
+- Từ 29/12/2026 CHỈ nhận đường link (http/https), không nhận tệp, áp dụng cho mọi ô minh chứng, biên bản, văn bản giao việc; máy chủ kiểm tra (chiLink) và từ chối H.upload. Nhiều link cách nhau bằng dấu chấm phẩy. Link và nội dung cũ giữ nguyên.
+- Tệp đã tải lên trước đó vẫn nằm trong Drive của tài khoản triển khai Apps Script (không xóa thư mục này): `SMART KPI - Minh chứng / <mã kỳ> / <mã - họ tên>`, chia sẻ "ai có đường liên kết đều xem được".
 
 ## Điểm nhà trường cần quyết định
 - Tiêu chí 1.2: chưa có nhiệm vụ nào được duyệt thì chưa tính; đã có nhiệm vụ mà không có việc phát sinh thì tính đủ 10 điểm. Phụ lục 2 không quy định trường hợp này.
