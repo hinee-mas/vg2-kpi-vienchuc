@@ -17,8 +17,8 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 
 ## Trục nhiệm vụ
 - Giáo viên 7 nhóm (GV01 giảng dạy; GV02 kiểm tra, đánh giá; GV03 giáo dục, quản lý học sinh; GV04 sinh hoạt chuyên môn; GV05 tự học, bồi dưỡng; GV06 hoạt động chung; GV07 phát sinh — tự tính vào tiêu chí 1.2). Giáo viên kiêm tổ trưởng thêm TT01–TT03 (10 nhóm). Mỗi nhóm gắn 7 chỉ số KPI giáo viên.
-- Quy trình: đăng ký → cấp trên trực tiếp duyệt (tổ viên: tổ trưởng; tổ trưởng: PHT; PHT: thẳng HT) → HT phê duyệt (HT duyệt được ở bước nào cũng là phê duyệt cuối) → nộp (link minh chứng, báo cáo, số sản phẩm) → chốt tiến độ → nghiệm thu chất lượng (số sản phẩm đạt, biên bản) → viên chức xác nhận.
-- Nhiệm vụ Chi đoàn: MỘT nhóm chung, không tách mã theo chức vụ Đoàn, gộp vào nhiệm vụ của mọi người có cột Doan trong NhanSu (BT, PBT, UV, DV; chỉ để ghi chức vụ). Mã lưu nội bộ DV01, không hiện trên giao diện. Chấm duyệt như nhiệm vụ khác: tổ trưởng/PHT → HT; Bí thư không có quyền duyệt riêng.
+- Quy trình (từ 29/12/2026, duyệt MỘT cấp): đăng ký → cấp trên trực tiếp duyệt là xong (tổ viên: tổ trưởng; tổ trưởng: PHT; PHT: HT; thiếu cấp nào thì HT duyệt thay) → nộp (link minh chứng, báo cáo, số sản phẩm) → chốt tiến độ → nghiệm thu chất lượng (số sản phẩm đạt, biên bản) → viên chức xác nhận.
+- Nhiệm vụ Chi đoàn: MỘT nhóm chung, không tách mã theo chức vụ Đoàn, gộp vào nhiệm vụ của mọi người có cột Doan trong NhanSu (BT, PBT, UV, DV; chỉ để ghi chức vụ). Mã lưu nội bộ DV01, không hiện trên giao diện. Duyệt như nhiệm vụ khác, do cấp trên trực tiếp; Bí thư không có quyền duyệt riêng.
 - Giáo viên chủ nhiệm (cột CN của NhanSu = tên lớp, quản trị phân công ở Tài khoản): CỘNG THÊM 5 nhóm CN01–CN05 vào 7 nhóm giáo viên, theo điểm b khoản 2 và khoản 3 Điều 26 Điều lệ kèm Thông tư 15/2026/TT-BGDĐT. Mỗi lớp một GVCN. CN06 và vị trí chính "CN" là cách cũ, chỉ giữ cho nhiệm vụ đã đăng ký.
 - Tổ trưởng Tổ Văn phòng: cộng thêm TVP01–TVP03 (Điều 14 Điều lệ).
 - Giáo viên làm Tổng phụ trách Đội (Huỳnh Thanh Phước) hoặc Phụ trách hoạt động Đội (Nguyễn Minh Triết), nhận biết theo chức vụ: cộng thêm TPT01–TPT03.
@@ -35,7 +35,7 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 
 ## Phiếu và xuất phiếu
 - Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Tải minh chứng ngay tại từng nhóm tiêu chí của phiếu: nhóm tính từ nhiệm vụ (số lượng, chất lượng, tiến độ) tải theo từng sản phẩm, lưu chung một chỗ với trang Nhiệm vụ; Phần A và các nhóm chấm mức tải trực tiếp cho nhóm (cột MCNhom). Gửi phiếu cần có minh chứng.
-- Khung "Cách chấm" đặt ngay dưới tiêu đề Phần A và Phần B (nội dung Phần B theo Phụ lục 2 hoặc 3), mở sẵn, thu gọn được, không in; dưới mỗi tiêu chí ghi điểm từng mức hoặc công thức.
+- Khung "Cách tính điểm Phần B" 3 bước đặt giữa, ngay dưới tiêu đề Phần B, không in; dưới mỗi tiêu chí ghi phép chia và các bậc điểm, bậc đang đạt được tô đậm; cột điểm ghi điểm và số liệu (ví dụ 9/10 sản phẩm = 90%) hoặc "Chưa tính" kèm lý do. Đầu phiếu chỉ còn họ tên, trạng thái, điểm và một dòng nhắc việc; nút xuất, in ở cuối phiếu.
 - Mọi tài khoản có phiếu (kể cả HT) tự xuất phiếu Word đúng mẫu Phụ lục II, kèm bảng chấm chi tiết và danh sách nhiệm vụ; HT/quản trị xuất hàng loạt .zip; In/Ctrl+P in đúng mẫu.
 
 ## Hạn và khóa
@@ -48,10 +48,10 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 
 ## Phân quyền (Điều 10)
 - Quản trị: tài khoản, kỳ/hạn, vị trí việc làm, nhật ký, mở lại, xem và xuất phiếu; không duyệt, chấm, xếp loại.
-- HT: phê duyệt, giao việc, chấm, quyết định xếp loại; tự đánh giá để nộp UBND xã, không tự xếp loại mình.
+- HT: duyệt, chấm, quyết định xếp loại kết quả cuối kỳ của toàn bộ viên chức; trong kỳ chỉ duyệt nhiệm vụ của PHT (và người chưa có cấp trên trực tiếp), giao việc; tự đánh giá để nộp UBND xã, không tự xếp loại mình.
 - Mọi viên chức (kể cả HT, PHT, tổ trưởng) đều tự chấm phiếu của mình; phân cấp dưới đây là phần cấp trên chấm duyệt. HT chấm duyệt toàn bộ.
 - Chấm duyệt gồm cả xếp loại: tổ trưởng xếp loại tổ viên, PHT xếp loại tổ trưởng (cột XepLoaiDX, NguoiDX của PhieuDG); HT phê duyệt từng người hoặc hàng loạt, đổi được mức; mức HT phê duyệt là mức chính thức (XepLoaiCuoi, Điều 10). Viên chức chỉ thấy kết quả sau khi HT phê duyệt.
-- PHT: duyệt nhiệm vụ, đánh giá tiến độ, chất lượng và chấm phiếu của tổ trưởng; giao việc, nhận xem xét, trả bổ sung; không phê duyệt cuối, không hoàn tất xếp loại. Tổ trưởng: duyệt, nghiệm thu, chấm và đề xuất cho thành viên trong tổ. HT đánh giá PHT. Viên chức: dữ liệu của mình. Không ai tự chấm mình; quyền kiểm tra ở máy chủ.
+- PHT: duyệt nhiệm vụ, đánh giá tiến độ, chất lượng và chấm phiếu của tổ trưởng; giao việc, gia hạn, nhận xem xét, trả bổ sung; không hoàn tất xếp loại. Tổ trưởng: duyệt, nghiệm thu, chấm và đề xuất cho thành viên trong tổ. HT đánh giá PHT. Viên chức: dữ liệu của mình. Không ai tự chấm mình; quyền kiểm tra ở máy chủ.
 
 ## Tài khoản, hiệu năng
 - Mật khẩu băm SHA-256 có salt; đổi mật khẩu mặc định lần đầu; khóa 10 phút sau 5 lần sai. Cấp lại mật khẩu một người/nhiều người/toàn bộ (gõ RESET), hủy phiên đang mở.
@@ -66,7 +66,8 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Tệp tải lên lưu trong Drive của tài khoản triển khai Apps Script: `SMART KPI - Minh chứng / <mã kỳ> / <mã - họ tên>`, chia sẻ "ai có đường liên kết đều xem được".
 
 ## Điểm nhà trường cần quyết định
-- Không có việc phát sinh thì tiêu chí 1.2 đang tính đủ 10 điểm; Phụ lục 2 không quy định trường hợp này.
+- Tiêu chí 1.2: chưa có nhiệm vụ nào được duyệt thì chưa tính; đã có nhiệm vụ mà không có việc phát sinh thì tính đủ 10 điểm. Phụ lục 2 không quy định trường hợp này.
+- Nhiệm vụ do chính Hiệu trưởng đăng ký hiện chưa có người duyệt trong hệ thống.
 - PHT chấm tổ trưởng khác khoản 2b Điều 10 Quy chế (Hiệu trưởng đánh giá tổ trưởng); cần văn bản phân công, ủy quyền hoặc sửa Quy chế.
 1. Quy tắc tổng hợp điểm năm (hiện: trung bình cộng các kỳ).
 2. Phạm vi phụ trách của từng phó hiệu trưởng nếu có nhiều PHT (hiện: mọi PHT đánh giá được mọi tổ trưởng).
