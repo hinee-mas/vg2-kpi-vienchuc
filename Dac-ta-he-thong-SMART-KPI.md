@@ -37,6 +37,7 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Phiếu dạng bảng như phụ lục + mục I–IV như mẫu Phụ lục II. Tải minh chứng ngay tại từng nhóm tiêu chí của phiếu: nhóm tính từ nhiệm vụ (số lượng, chất lượng, tiến độ) tải theo từng sản phẩm, lưu chung một chỗ với trang Nhiệm vụ; Phần A và các nhóm chấm mức tải trực tiếp cho nhóm (cột MCNhom). Gửi phiếu cần có minh chứng.
 - Khung "Điểm Phần B được tính như thế nào?" đặt giữa, ngay dưới tiêu đề Phần B, không in: bảng 3 cột (phần điểm, đếm cái gì, ví dụ bằng số cụ thể), không nhắc đến Hiệu trưởng; dưới mỗi tiêu chí ghi phép chia và các bậc điểm, bậc đang đạt được tô đậm; cột điểm ghi điểm và số liệu (ví dụ 9/10 sản phẩm = 90%) hoặc "Chưa tính" kèm lý do. Đầu phiếu chỉ còn họ tên, trạng thái, điểm và một dòng nhắc việc; nút xuất, in ở cuối phiếu.
 - Mọi tài khoản có phiếu (kể cả HT) tự xuất phiếu Word đúng mẫu Phụ lục II, kèm bảng chấm chi tiết và danh sách nhiệm vụ; HT/quản trị xuất hàng loạt .zip; In/Ctrl+P in đúng mẫu.
+- Xuất tổng hợp nhiệm vụ đăng ký của một kỳ thành 1 file Excel (nvAll, xuatNV; 30/12/2026): 3 trang Nhiệm vụ đăng ký, Theo từng người (có cả người chưa đăng ký), Theo tổ. Quản trị ở Kỳ và hạn nộp (chọn kỳ); quản trị, HT, PHT, tổ trưởng ở Tổng hợp, xếp loại (tổ trưởng chỉ lấy tổ mình).
 
 ## Hạn và khóa
 - Quy tắc chung: ngày 05 tháng đầu quý hoàn thành đánh giá quý trước (cả tự đánh giá và cấp trên) và đăng ký xong nhiệm vụ quý mới. Quản trị sửa được từng mốc của từng kỳ.
@@ -44,7 +45,9 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Quản trị xem danh sách chưa đăng ký ở Kỳ và hạn nộp, mở lại riêng phần đăng ký cho từng người hoặc nhiều người (cột MoDKDen của PhieuDG, ghi lý do).
 - Riêng đợt đầu (đặt lại 29/12/2026): Quý 4/2026–HK1 đăng ký nhiệm vụ, sản phẩm 31/12/2026–04/01/2027; tự chấm, tự xếp loại 05–08/01/2027; mọi sản phẩm tự đăng ký chung hạn nộp 08/01/2027 (người dùng không chọn hạn).
 - Hết hạn tự chấm: tài khoản chưa gửi phiếu bị khóa; quản trị mở riêng từng người ở Quản trị → Kỳ và hạn nộp → "Chưa hoàn thành phiếu tự chấm" (chuaTC, moNhap; ghi lý do, ngày mở đến).
-- Mốc Quý 1/2027: đăng ký 05–08/01/2027, đánh giá đến 05/04/2027.
+- Mốc Quý 1/2027: đăng ký nhiệm vụ, sản phẩm 05–08/01/2027, đánh giá đến 05/04/2027.
+- Kỳ thử (mã THU, Loai = thu; 30/12/2026): quản trị bật ở Quản trị → Kỳ và hạn nộp, chọn một viên chức thì tự mở kèm tổ trưởng, PHT, HT; mọi bước mở cùng lúc 14 ngày; chỉ người được chọn thấy; không vào kỳ mặc định, tổng hợp năm, kế thừa. Tắt là xóa hết dữ liệu có mã THU, không đụng kỳ thật.
+- Kiểm tra hệ thống (kiemTra, cùng trang): chỉ đọc, báo khác phiên bản giao diện/máy chủ (hằng số BAN ở cả hai tệp, phải đổi cùng nhau), mốc kỳ, trùng mã, thiếu tổ trưởng, thiếu vị trí việc làm, trùng chủ nhiệm.
 - Đăng ký trễ tự khóa (thêm, sửa, trình); nhiệm vụ bị trả lại vẫn sửa, trình lại được; việc cấp trên giao không bị khóa theo hạn đăng ký. Quản trị mở lại từng người (ghi lý do).
 - Nhiệm vụ có hạn vào hoặc sau ngày cuối kỳ được nộp đến hết hạn tự đánh giá mà không tính trễ.
 
