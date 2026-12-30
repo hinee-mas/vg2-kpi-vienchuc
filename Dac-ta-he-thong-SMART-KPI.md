@@ -46,7 +46,7 @@ Cập nhật: 27/12/2026. Căn cứ: Quy chế đánh giá, xếp loại chất 
 - Riêng đợt đầu (đặt lại 29/12/2026): Quý 4/2026–HK1 đăng ký nhiệm vụ, sản phẩm 31/12/2026–04/01/2027; tự chấm, tự xếp loại 05–08/01/2027; mọi sản phẩm tự đăng ký chung hạn nộp 08/01/2027 (người dùng không chọn hạn).
 - Hết hạn tự chấm: tài khoản chưa gửi phiếu bị khóa; quản trị mở riêng từng người ở Quản trị → Kỳ và hạn nộp → "Chưa hoàn thành phiếu tự chấm" (chuaTC, moNhap; ghi lý do, ngày mở đến).
 - Mốc Quý 1/2027 (chốt 30/12/2026): đăng ký nhiệm vụ, sản phẩm 08–10/01/2027, đánh giá đến 05/04/2027.
-- Kỳ không ghi ngày mở đăng ký (Quý 2–4/2027) thì mở từ ngày đầu kỳ đến ngày 05 tháng đầu quý; kỳ chưa bắt đầu thì không đăng ký, không tự chấm được. Người dùng chỉ thấy kỳ đang diễn ra và kỳ mở đăng ký trong 31 ngày tới; quản trị thấy mọi kỳ (sửa lỗi 30/12/2026).
+- Kỳ không ghi ngày mở đăng ký (Quý 2–4/2027) thì mở từ ngày đầu kỳ đến ngày 05 tháng đầu quý; kỳ chưa bắt đầu thì không đăng ký, không tự chấm được. Mọi tài khoản đều thấy đủ các kỳ trong danh sách, kỳ chưa tới ghi "Chưa đến kỳ" và chỉ xem (sửa lỗi 30/12/2026).
 - Kỳ thử (mã THU): đã kết thúc 30/12/2026, bỏ khỏi giao diện; bản nâng cấp 2026-12-30b xóa hết dữ liệu có mã THU và đặt lại mốc chính thức, không đụng kỳ thật.
 - Video hướng dẫn (30/12/2026): một video cho viên chức, một video cho tổ trưởng và Phó Hiệu trưởng.
 - Kiểm tra hệ thống (kiemTra, cùng trang): chỉ đọc, báo khác phiên bản giao diện/máy chủ (hằng số BAN ở cả hai tệp, phải đổi cùng nhau), mốc kỳ, trùng mã, thiếu tổ trưởng, thiếu vị trí việc làm, trùng chủ nhiệm.

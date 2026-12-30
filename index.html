@@ -264,7 +264,7 @@ function buildNav(){const el=$('nav'),sb=$('sub');if(!ME){el.innerHTML='';el.sty
  const ok=NAVS[ME.VaiTro]||NAVS.staff,gs=GRPS.map(g=>[g[0],g[1],g[2].filter(p=>ok.includes(p))]).filter(g=>g[2].length),nm=(NVR[ME.VaiTro]||{});
  el.innerHTML=gs.map(g=>{const on=g[2].includes(tab),n=g[2].reduce((a,p)=>a+(BADGE[p]||0),0);return `<button class="${on?'on':''}" onclick="go('${on?tab:g[2][0]}')">${nm[g[0]]||g[1]}${bdg(n)}</button>`}).join('');
  const cur=gs.find(g=>g[2].includes(tab));sb.innerHTML=cur&&cur[2].length>1?cur[2].map(p=>`<button class="${p==tab?'on':''}" onclick="go('${p}')">${NV[p]}${bdg(BADGE[p])}</button>`).join(''):''}
-const BAN='30.12.2026d',THU='THU',KYT=()=>KYS.filter(k=>k.Id!=THU);
+const BAN='30.12.2026e',THU='THU',KYT=()=>KYS.filter(k=>k.Id!=THU);
 const kyShort=k=>k.Loai=='hoc_ky'?'Quý 4/2026 – HK1':'Quý '+k.Id.charAt(1);
 const vnD=s=>s?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'';
 const homNay=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
